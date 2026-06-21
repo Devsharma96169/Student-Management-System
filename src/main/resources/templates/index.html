@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+
+    <link rel="stylesheet" href="/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+
+<nav>
+    <div class="logo">🎓 StudentMS</div>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#form-section">Add Student</a></li>
+        <li><a href="#students-section">Students</a></li>
+    </ul>
+</nav>
+
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+    <div class="hero-text">
+        <h1>Student Management System</h1>
+
+        <p>
+            Manage students efficiently with modern technology.
+            Add, Search, Update and Delete student records seamlessly.
+        </p>
+
+        <button onclick="document.getElementById('form-section').scrollIntoView()">
+            Get Started
+        </button>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png">
+    </div>
+
+</section>
+
+
+<!-- Form Section -->
+
+<section class="container" id="form-section">
+
+    <h2>Add / Update Student</h2>
+
+    <input type="hidden" id="studentId">
+
+    <input type="text" id="name" placeholder="Enter Name">
+
+    <input type="email" id="email" placeholder="Enter Email">
+
+    <button onclick="saveStudent()">Save Student</button>
+
+</section>
+
+
+<!-- Search -->
+
+<section class="search-box">
+
+    <input type="text"
+           id="search"
+           placeholder="Search by Name"
+           onkeyup="searchStudent()">
+
+</section>
+
+
+<!-- Table -->
+
+<section class="table-section" id="students-section">
+
+    <h2>Student Records</h2>
+
+    <table>
+
+        <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Actions</th>
+        </tr>
+        </thead>
+
+        <tbody id="studentTable">
+
+        </tbody>
+
+    </table>
+
+</section>
+
+<script src="/script.js"></script>
+
+</body>
+</html>
